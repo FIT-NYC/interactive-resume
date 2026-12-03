@@ -49,8 +49,8 @@ const VIEWS = {
         <button class="portrait" data-zoom="${A}emile.jpg"><img src="${A}emile.jpg" alt="Emile Schoemans in the New York office"></button>
         <div>
           <p>I hold an MSc in Business Engineering from Ghent University, where I majored in Data Analytics, and currently work as a business intern in investment attraction at Flanders Investment &amp; Trade in New York.</p>
-          <p>My work combines market and company research with data analysis: screening investors and companies, building the datasets behind that screening, and presenting the results so that colleagues can act on them. During the internship I built several tools for the office with the help of AI; they are shown on this site.</p>
-          <p>Outside work, I was a scout leader at Sea Scouts De Boekaniers until this summer and a sailing instructor at Sport Vlaanderen Nieuwpoort.</p>
+          <p>I am interested in data-driven strategy and the practical use of AI in business. During the internship I built several tools for the office that colleagues use day to day; they are shown on this site.</p>
+          <p>Outside work, I have been a sailing instructor since 2018, at Sport Vlaanderen Nieuwpoort and Sint-Pietersplas Brugge, and I was a scout leader at Sea Scouts De Boekaniers until this summer.</p>
           <dl class="kv">
             <dt>Education</dt><dd>MSc Business Engineering (major in Data Analytics) and BSc Business Engineering, Ghent University</dd>
             <dt>Current role</dt><dd>Business Intern, Flanders Investment &amp; Trade, New York</dd>
@@ -67,16 +67,17 @@ const VIEWS = {
   },
 
   atlas: {
-    title: "flanders-us-vc-atlas.vercel.app",
+    title: "flanders-us-investor-atlas.vercel.app",
     html: () => `
       <p class="eyebrow">Featured · Flanders Investment &amp; Trade, New York</p>
-      <h2 class="title">Flanders–US VC Atlas</h2>
-      <p class="lede">A public website that maps which US venture investors have backed Flemish start-ups, so a founder or a colleague can go from "who invests in companies like this?" to a shortlist in a minute.</p>
-      <div class="actions">${ext("https://flanders-us-vc-atlas.vercel.app/", "Open the live atlas")}</div>
-      ${shot("vc-atlas.png", "Screenshot of the Flanders–US VC Atlas with a map of Flemish start-ups", "crop")}
+      <h2 class="title">Flanders–US Investor Atlas</h2>
+      <p class="lede">A website that maps which US investors have backed Flemish start-ups, so a founder or a colleague can go from "who invests in companies like this?" to a shortlist in a minute.</p>
+      <div class="actions">${ext("https://flanders-us-investor-atlas.vercel.app/", "Open the live atlas")}</div>
+      <p class="note">The live atlas is password-protected for the office. Happy to demo it.</p>
+      ${shot("vc-atlas.png", "Screenshot of the Flanders–US Investor Atlas", "crop")}
       <div class="stats">
-        <div class="stat hi"><b>900</b><span>Flemish start-ups and scale-ups in the landscape</span></div>
-        <div class="stat"><b>3</b><span>views: Flanders insights, Flanders–US, Europe–US</span></div>
+        <div class="stat hi"><b>121</b><span>US investors in Flemish start-ups</span></div>
+        <div class="stat"><b>960</b><span>Flemish companies in the start-up landscape</span></div>
         <div class="stat"><b>Daily</b><span>news refresh and automatic data backup</span></div>
       </div>
       <h4>What it does</h4>
@@ -191,29 +192,6 @@ CHANGE | account | field | new value | H/M/L | source URL | reason</pre>
       <div class="tags"><span>Claude</span><span>Vercel</span><span>Supabase</span><span>Offline-first PWA</span></div>`
   },
 
-  expansion: {
-    title: "flanders-us-expansion-map",
-    html: () => `
-      <p class="eyebrow">In progress · lead scoring</p>
-      <h2 class="title">US Expansion Map</h2>
-      <p class="lede">Which US companies might open something in Flanders next? A data pipeline that collects public filings, scores companies on expansion signals and puts the best leads on a map for the investment team.</p>
-      <div class="stats">
-        <div class="stat hi"><b>3,800</b><span>candidate companies collected</span></div>
-        <div class="stat"><b>300</b><span>top-tier companies enriched for review</span></div>
-        <div class="stat"><b>100%</b><span>public data, every lead with a source</span></div>
-      </div>
-      <h4>The pipeline</h4>
-      <div class="flow"><span>Collect</span><i>→</i><span>Filter &amp; score</span><i>→</i><span>Enrich</span><i>→</i><span>Map &amp; directory</span><i>→</i><span>Human review</span></div>
-      <ul>
-        <li><b>Collect:</b> SEC Form D funding filings and ClinicalTrials.gov, merged per company.</li>
-        <li><b>Score:</b> an expansion score built from funding, sector and Europe signals. A screening aid, not a verdict.</li>
-        <li><b>Enrich:</b> websites and headcount estimates, found and verified by script.</li>
-        <li><b>Use:</b> a password-protected map and directory, with a short "why Flanders" rationale per company.</li>
-      </ul>
-      <p class="note">Built on the same structure as the VC Atlas, so the two can be merged: a company linked to its investors.</p>
-      <div class="tags"><span>Python</span><span>Web scraping</span><span>SEC EDGAR</span><span>Supabase</span><span>Vercel</span></div>`
-  },
-
   invites: {
     title: "fit-nyc.github.io",
     html: () => `
@@ -248,10 +226,12 @@ CHANGE | account | field | new value | H/M/L | source URL | reason</pre>
       </div>
       <h4>What I do there</h4>
       <ul>
-        <li>Research US market-entry opportunities for Flemish businesses.</li>
-        <li>Screen prospective partners, clients and North American investors.</li>
-        <li>Build the tools on this page so the research keeps being used after I leave.</li>
+        <li>Built an investor atlas of 121 US investors in Flemish start-ups and a start-up insights site covering 960 companies.</li>
+        <li>Cleaned about 1,900 CRM accounts in six days with AI agents (5,600 logged changes) and pitched the method to headquarters.</li>
+        <li>Screened the 780 exhibitors of a defence trade show and shortlisted 66 in an offline app for the team.</li>
+        <li>Represented FIT at Climate Week NYC and at transatlantic business and investment panels.</li>
       </ul>
+      <div class="actions"><button class="btn ghost" data-k="atlas">Investor Atlas</button><button class="btn ghost" data-k="crm">CRM cleanup</button><button class="btn ghost" data-k="booth">Booth Finder</button></div>
       <div class="actions">${ext("https://www.flandersinvestmentandtrade.com/en", "Visit FIT")}</div>`
   },
 
@@ -326,14 +306,14 @@ CHANGE | account | field | new value | H/M/L | source URL | reason</pre>
         root.querySelector("#simBots").textContent = "🚜".repeat(n);
         const line = pct.map((p, i) => `${X(i)},${Y(p)}`).join(" ");
         svg.innerHTML = `
-          <rect x="${X(5)}" y="14" width="${X(8) - X(5)}" height="176" fill="#e6dfd2"/>
+          <rect x="${X(5)}" y="14" width="${X(8) - X(5)}" height="176" fill="#e8eef5"/>
           <text x="${X(6.5)}" y="30" text-anchor="middle" font-size="11" fill="#7a8499">gains flatten</text>
-          ${[0, 20, 40, 60, 80].map(v => `<line x1="40" x2="536" y1="${Y(v)}" y2="${Y(v)}" stroke="#d9d3c6"/><text x="32" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="#7a8499">${v}%</text>`).join("")}
+          ${[0, 20, 40, 60, 80].map(v => `<line x1="40" x2="536" y1="${Y(v)}" y2="${Y(v)}" stroke="#dfe4ec"/><text x="32" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="#7a8499">${v}%</text>`).join("")}
           ${pct.map((_, i) => `<text x="${X(i)}" y="208" text-anchor="middle" font-size="11" fill="#7a8499">${i}</text>`).join("")}
-          <polyline points="${line}" fill="none" stroke="#0f6b75" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
-          ${pct.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p)}" r="4" fill="#0f6b75"/>`).join("")}
-          <line x1="${X(n)}" x2="${X(n)}" y1="${Y(pct[n])}" y2="190" stroke="#e2702a" stroke-dasharray="4 4"/>
-          <circle cx="${X(n)}" cy="${Y(pct[n])}" r="9" fill="#e2702a" stroke="#fff" stroke-width="3"/>`;
+          <polyline points="${line}" fill="none" stroke="#1f4e8c" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+          ${pct.map((p, i) => `<circle cx="${X(i)}" cy="${Y(p)}" r="4" fill="#1f4e8c"/>`).join("")}
+          <line x1="${X(n)}" x2="${X(n)}" y1="${Y(pct[n])}" y2="190" stroke="#0f7c8a" stroke-dasharray="4 4"/>
+          <circle cx="${X(n)}" cy="${Y(pct[n])}" r="9" fill="#0f7c8a" stroke="#fff" stroke-width="3"/>`;
       };
       range.addEventListener("input", draw); draw();
     }
@@ -480,20 +460,20 @@ CHANGE | account | field | new value | H/M/L | source URL | reason</pre>
   scouts: {
     title: "deboekaniers.be",
     html: () => `
-      <p class="eyebrow">2019 – 2026 · Belgium</p>
-      <h2 class="title">Sea Scouts De Boekaniers</h2>
-      <p class="lede">Scout leader at Sea Scouts De Boekaniers until summer 2026, and sailing instructor at Sport Vlaanderen Nieuwpoort, teaching children to sail and coordinating a team of instructors.</p>
+      <p class="eyebrow">Since 2018 · Bruges and Nieuwpoort</p>
+      <h2 class="title">Sailing &amp; Sea Scouts</h2>
+      <p class="lede">Sailing instructor since 2018 at Sport Vlaanderen Nieuwpoort and Sint-Pietersplas Brugge, and scout leader at Sea Scouts De Boekaniers in Bruges from 2019 until summer 2026.</p>
       <figure>${photo("sailing.jpg", "Young sailors in small dinghies with colourful sails", "wide")}</figure>
       <div class="stats">
-        <div class="stat hi"><b>15</b><span>instructors led</span></div>
-        <div class="stat"><b>200+</b><span>children in the advanced sailing programme</span></div>
-        <div class="stat"><b>7 yrs</b><span>as a leader</span></div>
+        <div class="stat hi"><b>15</b><span>instructors led on the advanced sailing course</span></div>
+        <div class="stat"><b>200+</b><span>children on that course</span></div>
+        <div class="stat"><b>7–16</b><span>age of the children I teach to sail</span></div>
       </div>
-      <h4>Responsibilities</h4>
+      <h4>What I did</h4>
       <ul>
-        <li>Planning and running the advanced sailing programme, with safety on the water as the first priority.</li>
-        <li>Leading and mentoring a team of 15 instructors.</li>
-        <li>Coordinating activities and camps as a scout leader.</li>
+        <li><b>Sailing instructor</b> (2018 – present): teaching children between 7 and 16 to sail, at Sport Vlaanderen Nieuwpoort and Sint-Pietersplas Brugge.</li>
+        <li><b>Head instructor</b> of the advanced sailing course of FOS Open Scouting Flanders, leading 15 instructors and 200+ children.</li>
+        <li><b>Scout leader</b> at De Boekaniers (2019 – 2026): weekly sailing activities, coaching young people in teamwork and responsibility.</li>
       </ul>
       <div class="actions">${ext("https://www.deboekaniers.be/", "Visit De Boekaniers")}</div>`
   },
@@ -515,19 +495,19 @@ CHANGE | account | field | new value | H/M/L | source URL | reason</pre>
       <h4>See it applied</h4>
       <div class="actions">
         <button class="btn" data-k="crm">CRM cleanup case study</button>
-        <button class="btn ghost" data-k="atlas">VC Atlas</button>
+        <button class="btn ghost" data-k="atlas">Investor Atlas</button>
         <button class="btn ghost" data-k="booth">Booth Finder</button>
       </div>
       <div class="tags"><span>Claude</span><span>GitHub</span><span>Supabase</span><span>Vercel</span><span>Python</span></div>`
   }
 };
 
-const ORDER = ["me", "atlas", "crm", "booth", "expansion", "invites", "fit", "climate", "thesis", "ugent", "zagreb", "hotel", "rail", "kaggle", "scouts", "howai"];
+const ORDER = ["me", "atlas", "crm", "booth", "invites", "fit", "climate", "thesis", "ugent", "zagreb", "hotel", "rail", "kaggle", "scouts", "howai"];
 
 const HOME = () => `
   <div class="view home">
     <div class="hero">
-      <svg class="arrow" viewBox="0 0 100 60" fill="none" stroke="#ffd166" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M95 30H12M34 8 10 30l24 22"/></svg>
+      <svg class="arrow" viewBox="0 0 100 60" fill="none" stroke="#7fd3df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M95 30H12M34 8 10 30l24 22"/></svg>
       <p class="eyebrow">Interactive resume</p>
       <h2 class="title">Click my resume. See the work.</h2>
       <p class="lede">Every highlighted line on the left opens here: live tools, case studies, screenshots and photos. Start anywhere, or with one of these.</p>
@@ -536,7 +516,7 @@ const HOME = () => `
       <div class="tiles">
         <button class="tile big" data-k="atlas">
           <span class="thumb"><img src="${A}vc-atlas.png" alt=""></span>
-          <span class="t"><span class="badge">Start here</span><b>Flanders–US VC Atlas</b><span>A live map of the US investors behind Flemish start-ups.</span></span>
+          <span class="t"><span class="badge">Start here</span><b>Flanders–US Investor Atlas</b><span>A live map of the US investors behind Flemish start-ups.</span></span>
         </button>
         <button class="tile" data-k="crm"><span class="thumb"><img src="${A}crm-after-class.png" alt=""></span><span class="t"><b>CRM cleanup with AI</b><span>1,900 accounts in 6 days, fully logged.</span></span></button>
         <button class="tile" data-k="booth"><span class="thumb"><img src="${A}booth-wide.png" alt=""></span><span class="t"><b>Booth Finder</b><span>780 exhibitors, one phone app.</span></span></button>
