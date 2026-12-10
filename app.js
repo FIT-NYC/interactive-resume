@@ -476,33 +476,10 @@ CHANGE | account | field | new value | H/M/L | source URL | reason</pre>
         <li><b>Scout leader</b> at De Boekaniers (2019 – 2026): weekly sailing activities, coaching young people in teamwork and responsibility.</li>
       </ul>
       <div class="actions">${ext("https://www.deboekaniers.be/", "Visit De Boekaniers")}</div>`
-  },
-
-  howai: {
-    title: "how-i-work-with-ai",
-    html: () => `
-      <p class="eyebrow">Method</p>
-      <h2 class="title">How I work with AI</h2>
-      <p class="lede">AI makes the research fast. The value comes from the rules around it. The same five habits sit behind every project on this page.</p>
-      <ol class="steps">
-        <li><b>Narrow jobs</b>Never "clean the CRM". One account, one question, one output format.</li>
-        <li><b>Written rules</b>Conventions decide. The model does not get to improvise policy.</li>
-        <li><b>Sources or nothing</b>Every fact carries a link. Unverified means empty.</li>
-        <li><b>Log everything</b>Old value, new value, reason. Anything can be undone.</li>
-        <li><b>People decide doubt</b>The AI flags; a colleague makes the call.</li>
-        <li><b>Ship something usable</b>A link a colleague can open on a phone beats a report.</li>
-      </ol>
-      <h4>See it applied</h4>
-      <div class="actions">
-        <button class="btn" data-k="crm">CRM cleanup case study</button>
-        <button class="btn ghost" data-k="atlas">Investor Atlas</button>
-        <button class="btn ghost" data-k="booth">Booth Finder</button>
-      </div>
-      <div class="tags"><span>Claude</span><span>GitHub</span><span>Supabase</span><span>Vercel</span><span>Python</span></div>`
   }
 };
 
-const ORDER = ["me", "atlas", "crm", "booth", "invites", "fit", "climate", "thesis", "ugent", "zagreb", "hotel", "rail", "kaggle", "scouts", "howai"];
+const ORDER = ["me", "atlas", "crm", "booth", "invites", "fit", "climate", "thesis", "ugent", "zagreb", "hotel", "rail", "kaggle", "scouts"];
 
 const HOME = () => `
   <div class="view home">
